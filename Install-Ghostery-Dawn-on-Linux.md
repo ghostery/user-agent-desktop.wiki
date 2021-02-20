@@ -9,7 +9,7 @@
     ```
 
 
-2) Download The latest Ghostery Dawn for Linux [here](https://get.ghosterybrowser.com/download/linux)
+2) Download the latest version of Ghostery Dawn for Linux [here](https://get.ghosterybrowser.com/download/linux)
 
 3) Extract the file you just downloaded into `~/Ghostery`
     ```
