@@ -5,7 +5,7 @@
 1) First, if you have previously installed Ghostery Dawn, we recommend making a backup of your `~/.ghostery\ browser` directory
     
     ```sh
-    tar zcPf ~/ghostery-backup-$(date +%s).tar.gz ~/.ghostery\ browser
+    tar zcPf ~/ghostery-backup-$(date +%s).tar.bz2 ~/.ghostery\ browser
     ```
 
 
