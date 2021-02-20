@@ -26,7 +26,7 @@
 
     4) Make sure that the default profile is still selected
 
-    5) Click exit to close the profile manager (do not start Ghostery Ghostery)
+    5) Click exit to close the profile manager (do not start Ghostery)
 
     6) Run the following shell script to add dawn to your path:
 
