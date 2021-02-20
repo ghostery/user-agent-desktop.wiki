@@ -9,18 +9,18 @@
     ```
 
 
-2) Download The latest Ghostery Dawn for Linux [here](https://get.ghosterybrowser.com/download/linux).
+2) Download The latest Ghostery Dawn for Linux [here](https://get.ghosterybrowser.com/download/linux)
 
 3) Extract the file you downloaded into `~/Ghostery`
     ```
     tar jxf Ghostery*.tar.bz2 -C $HOME
     ```
 
-4) Next, if this is the first time you have installed a Ghostery Dawn build, do the following:
+4) Next, if this is the first time you have installed a Ghostery Dawn build, run through the following steps:
 
     1) Quit any instances of Ghostery Dawn you have open.
 
-    2) Run `~/Ghostery/Ghostery -ProfileManager` to start the Ghostery Browser profile manager
+    2) Run `~/Ghostery/Ghostery -ProfileManager` to start the Ghostery Dawn Profile Manager
 
     3) Create a new profile called `ghostery-build`
 
