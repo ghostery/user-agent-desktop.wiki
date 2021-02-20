@@ -45,6 +45,7 @@
 6) (Optional) You may also want to add now add your `~/bin` directory to your path to be able to run the `ghostery` command from any folder.
 
     1) Add `~/bin` to your `$PATH` in your shell config:
+
         bash:
         ```sh
         echo 'export PATH="$PATH:~/bin"' >> ~/.bash_profile
