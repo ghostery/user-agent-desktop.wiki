@@ -42,7 +42,7 @@
 
 5) Success! The `ghostery` command in your `~/bin` directory will now run Ghostery Dawn with the `ghostery-build` profile.
 
-6) (Optional) You may also want to add now add your `~/bin` directory to your path to be able to run the `ghostery` command from any folder.
+6) (Optional) You may also want to add the `~/bin` directory to your path so you can run the `ghostery` command from any folder.
 
     1) Add `~/bin` to your `$PATH` in your shell config:
 
