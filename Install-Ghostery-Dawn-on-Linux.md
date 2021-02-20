@@ -1,4 +1,4 @@
-**Note: We currently only build Dawn on Linux for x86_64, if you are interested in Dawn for linux on arm, please note your support in [this issue](https://github.com/ghostery/user-agent-desktop/issues/487).**
+**Note: We currently only build Dawn on Linux for x86_64, if you are interested in Dawn for Linux on arm, please note your support in [this issue](https://github.com/ghostery/user-agent-desktop/issues/487).**
 
 # The following instructions will install Ghostery Dawn in your home directory.
 
