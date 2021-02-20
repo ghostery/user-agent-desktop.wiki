@@ -30,15 +30,15 @@
 
     6) Run the following shell script to add dawn to your path:
 
-    ```sh
-    mkdir -p ~/bin
-    cat > ~/bin/ghostery <<END
-    #!/bin/bash
+        ```sh
+        mkdir -p ~/bin
+        cat > ~/bin/ghostery <<END
+        #!/bin/bash
 
-    exec "\$HOME/Ghostery/Ghostery” -P ghostery-build "\$@"
-    END
-    chmod 755 ~/bin/ghostery
-    ```
+        exec "\$HOME/Ghostery/Ghostery” -P ghostery-build "\$@"
+        END
+        chmod 755 ~/bin/ghostery
+        ```
 
 5) Success! The `ghostery` command in your `~/bin` directory will now run Ghostery Dawn with the `ghostery-build` profile.
 
