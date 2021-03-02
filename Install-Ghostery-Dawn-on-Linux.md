@@ -35,7 +35,7 @@
         cat > ~/bin/ghostery <<END
         #!/bin/bash
 
-        exec "\$HOME/Ghostery/Ghostery” -P ghostery-build "\$@"
+        exec "\$HOME/Ghostery/Ghostery" -P ghostery-build "\$@"
         END
         chmod 755 ~/bin/ghostery
         ```
